@@ -15,7 +15,7 @@ Default inputs: A1 = 5, A2 = 10, f1 = 5 Hz, f2 = 20 Hz, N = 210 samples, fs = 25
 | Window | Formula |
 |---|---|
 | Rectangular | `w[n] = 1` |
-| Triangular | `w[n] = 1 - |2n - (N-1)| / (N-1)` |
+| Triangular | `w[n] = 1 - \|2n - (N-1)\| / (N-1)` |
 | Hanning | `w[n] = 0.5 - 0.5 · cos(2πn / (N-1))` |
 | Hamming | `w[n] = 0.54 - 0.46 · cos(2πn / (N-1))` |
 | Blackman | `w[n] = 0.42 - 0.5 · cos(2πn / (N-1)) + 0.08 · cos(4πn / (N-1))` |
